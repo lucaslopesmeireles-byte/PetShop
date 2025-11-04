@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Petshop</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">🐾 PetShop</div>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" onclick="closeMenu()">Home</a></li>
+          <li><a href="#servicos" onclick="closeMenu()">Serviços</a></li>
+          <li><a href="#cadastro" onclick="closeMenu()">Cadastro</a></li>
+          <li><a href="#agendamento" onclick="closeMenu()">Agendamento</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <h1>Bem-vindo ao PetShop</h1>
+      <p>Cuidando do seu melhor amigo com amor e carinho</p>
+      <button class="btn" onclick="scrollToSection('cadastro')">
+        Cadastre-se Agora
+      </button>
+    </section>
+
+    <section class="container" id="servicos">
+      <h2 class="section-title">Nossos Serviços</h2>
+      <div class="services">
+        <div class="service-card">
+          <div class="service-icon">🛁</div>
+          <h3>Banho e Tosa</h3>
+          <p>
+            Deixe seu pet limpinho e cheiroso com nossos profissionais
+            especializados
+          </p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🏥</div>
+          <h3>Veterinário</h3>
+          <p>Consultas e acompanhamento com veterinários experientes</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🏨</div>
+          <h3>Hotel Pet</h3>
+          <p>Hospedagem confortável e segura para seu animal de estimação</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🎾</div>
+          <h3>Pet Shop</h3>
+          <p>Produtos de qualidade para alimentação e diversão</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-section" id="cadastro">
+      <div class="form-container">
+        <h2 class="section-title">Cadastro de Cliente</h2>
+        <div class="success-message" id="cadastroSuccess">
+          Cadastro realizado com sucesso!
+        </div>
+        <form id="cadastroForm">
+          <div class="form-group">
+            <label for="nome">Nome Completo *</label>
+            <input type="text" id="nome" required />
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" required />
+          </div>
+          <div class="form-group">
+            <label for="telefone">Telefone *</label>
+            <input type="tel" id="telefone" required />
+          </div>
+          <div class="form-group">
+            <label for="endereco">Endereço</label>
+            <input type="text" id="endereco" />
+          </div>
+          <div class="form-group">
+            <label for="nomePet">Nome do Pet *</label>
+            <input type="text" id="nomePet" required />
+          </div>
+          <div class="form-group">
+            <label for="tipoPet">Tipo de Pet *</label>
+            <select id="tipoPet" required>
+              <option value="">Selecione</option>
+              <option value="cachorro">Cachorro</option>
+              <option value="gato">Gato</option>
+              <option value="passaro">Pássaro</option>
+              <option value="outros">Outros</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-submit">Cadastrar</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="form-section" id="agendamento" style="background: white">
+      <div class="form-container">
+        <h2 class="section-title">Agendar Serviço</h2>
+        <div class="success-message" id="agendamentoSuccess">
+          Agendamento realizado com sucesso!
+        </div>
+        <form id="agendamentoForm">
+          <div class="form-group">
+            <label for="nomeCliente">Nome do Cliente *</label>
+            <input type="text" id="nomeCliente" required />
+          </div>
+          <div class="form-group">
+            <label for="emailCliente">E-mail *</label>
+            <input type="email" id="emailCliente" required />
+          </div>
+          <div class="form-group">
+            <label for="servico">Serviço Desejado *</label>
+            <select id="servico" required>
+              <option value="">Selecione</option>
+              <option value="banho">Banho e Tosa</option>
+              <option value="veterinario">Consulta Veterinária</option>
+              <option value="hotel">Hotel Pet</option>
+              <option value="vacina">Vacinação</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="data">Data Preferencial *</label>
+            <input type="date" id="data" required />
+          </div>
+          <div class="form-group">
+            <label for="horario">Horário *</label>
+            <input type="time" id="horario" required />
+          </div>
+          <div class="form-group">
+            <label for="observacoes">Observações</label>
+            <textarea
+              id="observacoes"
+              placeholder="Alguma informação adicional?"
+            ></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Agendar</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 PetLove - Todos os direitos reservados</p>
+      <p>📞 (11) 1234-5678 | 📧 contato@petlove.com.br</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
